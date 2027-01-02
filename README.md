@@ -30,7 +30,7 @@
 
 ### :studio_microphone:  Podcast DOUBLE SLASH [//.][podcast]
 <!-- BLOG-POST-LIST:START -->
-- [Rétrospective 2026](https://double-slash.dev/podcasts/retro-2026/)
+- [Rétrospective 2026 : l’année qui a ébranlé le dev](https://double-slash.dev/podcasts/retro-2026/)
 - [Modèles de décision, une IA qui répond en 10 ms](https://double-slash.dev/podcasts/decision_model/)
 - [News novembre 2026, Discord lâche Electron, OVH lance son premier LLM et Cactus met l&#39;IA dans une montre](https://double-slash.dev/podcasts/news-nov-26-rc1/)
 - [React Native, encore valable en 2026 ? avec David Leuliette](https://double-slash.dev/podcasts/react-native/)
